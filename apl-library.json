@@ -1,0 +1,20 @@
+{
+  "name": "cyvcf2",
+  "package": "cyvcf2",
+  "version": "1.0.0",
+  "title": "مكتبة cyvcf2 — مكتبة cyvcf2 للغة APL للغة APL",
+  "description": "مكتبة cyvcf2 للغة APL. كلمات عربية للغة APL تلف حزمة cyvcf2.",
+  "entry": "cyvcf2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cyvcf2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cyvcf2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cyvcf2"
+}
